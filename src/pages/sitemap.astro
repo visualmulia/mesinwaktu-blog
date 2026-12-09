@@ -59,9 +59,51 @@ const categories = [
 ];
 
 const assignedSlugs = new Set(categories.flatMap((c) => c.slugs));
-const uncategorizedPosts = posts.filter((p) => !assignedSlugs.has(p.slug));
+const validCatIds = new Set(categories.map((c) => c.id));
+
+function inferCategory(post: (typeof posts)[number]): string {
+	if (post.data.category && validCatIds.has(post.data.category)) {
+		return post.data.category;
+	}
+	const text = `${post.data.title} ${(post.data.tags || []).join(' ')}`.toLowerCase();
+	if (/python|coding|deepseek|website|chatbot|api|developer|mcp|git|script|program/.test(text)) {
+		return 'coding-web';
+	}
+	if (/seo|sosial media|email marketing|presentasi|gambar|video|konten|copywriting|iklan/.test(text)) {
+		return 'konten-marketing';
+	}
+	if (/bahasa|belajar|extension|browser|riset|skripsi|prompt/.test(text)) {
+		return 'belajar-tools';
+	}
+	return 'produktivitas-bisnis';
+}
+
+const dynamicByCat = new Map<string, (typeof posts)[number][]>();
+for (const c of categories) {
+	dynamicByCat.set(c.id, []);
+}
+for (const p of posts) {
+	if (!assignedSlugs.has(p.slug)) {
+		const cid = inferCategory(p);
+		dynamicByCat.get(cid)?.push(p);
+	}
+}
+const uncategorizedPosts: (typeof posts)[number][] = [];
 
 const getPostBySlug = (slug: string) => posts.find((p) => p.slug === slug);
+
+const resolvedCategories = categories.map((cat) => {
+	const staticPosts = cat.slugs
+		.map((s) => getPostBySlug(s))
+		.filter((p): p is NonNullable<typeof p> => Boolean(p));
+	const extraPosts = (dynamicByCat.get(cat.id) || []).sort(
+		(a, b) => new Date(b.data.date).getTime() - new Date(a.data.date).getTime()
+	);
+	return {
+		...cat,
+		categoryPosts: [...extraPosts, ...staticPosts]
+	};
+});
 
 const formatDate = (dateStr: string | Date) => {
 	const options: Intl.DateTimeFormatOptions = { year: 'numeric', month: 'short', day: 'numeric' };
@@ -121,10 +163,8 @@ const formatDate = (dateStr: string | Date) => {
 
 			<!-- Categories Group -->
 			<div class="categories-list">
-				{categories.map((cat) => {
-					const categoryPosts = cat.slugs
-						.map((s) => getPostBySlug(s))
-						.filter(Boolean);
+				{resolvedCategories.map((cat) => {
+					const categoryPosts = cat.categoryPosts;
 
 					return (
 						<div id={cat.id} class="category-block">
