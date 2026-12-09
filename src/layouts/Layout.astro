@@ -19,7 +19,7 @@ const {
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
 const ogImage = image
 	? (image.startsWith('http') ? image : new URL(image, Astro.site ?? Astro.url.origin).href)
-	: new URL('/favicon.svg', Astro.site ?? Astro.url.origin).href;
+	: new URL('/images/mesinwaktu-logo.png', Astro.site ?? Astro.url.origin).href;
 ---
 
 <!doctype html>
@@ -27,7 +27,9 @@ const ogImage = image
 	<head>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" sizes="any" />
+		<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+		<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 		<meta name="generator" content={Astro.generator} />
 		
 		<!-- SEO Meta Tags -->
@@ -55,7 +57,8 @@ const ogImage = image
 		<header class="header">
 			<div class="container header-container">
 				<a href="/" class="logo">
-					Mesin<span>Waktu</span>.
+					<img src="/images/mesinwaktu-logo.png" alt="Logo MesinWaktu" class="logo-img" width="28" height="28" />
+					<span>Mesin<span class="logo-accent">Waktu</span>.</span>
 				</a>
 				<nav class="nav">
 					<a href="/" class="nav-link">Home</a>
@@ -78,7 +81,10 @@ const ogImage = image
 		<footer class="footer">
 			<div class="container footer-container">
 				<div class="footer-brand">
-					<a href="/" class="logo">Mesin<span>Waktu</span>.</a>
+					<a href="/" class="logo">
+						<img src="/images/mesinwaktu-logo.png" alt="Logo MesinWaktu" class="logo-img" width="26" height="26" />
+						<span>Mesin<span class="logo-accent">Waktu</span>.</span>
+					</a>
 					<p class="footer-desc">Eksplorasi kecerdasan buatan, tren teknologi masa depan, dan panduan praktis pemanfaatan AI untuk melipatgandakan produktivitas Anda.</p>
 				</div>
 				<div class="footer-divider"></div>
@@ -117,13 +123,24 @@ const ogImage = image
 	}
 
 	.logo {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.55rem;
 		font-family: var(--font-display);
 		font-size: 1.5rem;
 		font-weight: 800;
 		letter-spacing: -0.5px;
 	}
 
-	.logo span {
+	.logo-img {
+		width: 28px;
+		height: 28px;
+		object-fit: contain;
+		flex-shrink: 0;
+		display: block;
+	}
+
+	.logo .logo-accent {
 		color: var(--accent);
 	}
 
