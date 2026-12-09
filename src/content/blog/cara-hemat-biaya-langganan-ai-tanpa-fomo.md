@@ -1,15 +1,17 @@
 ---
-title: "Sebelum Langganan Tool AI Baru Lagi, Cek Dulu Cara Menghemat Uang Kamu"
-date: "2026-12-09T22:20:00+08:00"
-author: "Tim Redaksi MesinWaktu"
-featured_image: ""
+title: Sebelum Langganan Tool AI Baru Lagi, Cek Dulu Cara Menghemat Uang Kamu
+date: 2026-12-09T22:20:00+08:00
+author: Tim Redaksi MesinWaktu
+featured_image: /images/uploads/audit-ai-subscriptions-without-fomo-2-2-.png
+description: Kebanyakan orang tidak sadar mereka membayar dobel untuk langganan
+  AI yang jarang terpakai penuh. Ini strategi praktis mengatur anggaran AI agar
+  tetap maksimal tanpa boncos tiap bulan.
 tags:
-  - "AI Tools"
-  - "Biaya AI"
-  - "Produktivitas AI"
-  - "OpenRouter"
-  - "Google AI Pro"
-description: "Kebanyakan orang tidak sadar mereka membayar dobel untuk langganan AI yang jarang terpakai penuh. Ini strategi praktis mengatur anggaran AI agar tetap maksimal tanpa boncos tiap bulan."
+  - AI Tools
+  - Biaya AI
+  - Produktivitas AI
+  - OpenRouter
+  - Google AI Pro
 ---
 
 Pernah merasa kaget waktu cek mutasi rekening atau tagihan kartu di akhir bulan?
