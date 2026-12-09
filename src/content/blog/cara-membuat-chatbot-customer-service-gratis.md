@@ -63,4 +63,4 @@ Berikut adalah perbandingan beberapa platform pembuat chatbot gratis yang popule
 
 ## Kesimpulan
 
-Membuat chatbot customer service gratis bukan lagi hal yang rumit. Dengan memilih platform yang tepat dan mengikuti langkah-langkah di atas, Anda dapat meningkatkan layanan pelanggan tanpa mengeluarkan biaya besar. Mulailah dari tujuan yang jelas, pilih platform gratis seperti HubSpot atau Chatera, dan integrasikan dengan saluran komunikasi Anda. Segera coba dan rasakan manfaatnya bagi bisnis Anda!
+Membuat chatbot customer service gratis bukan lagi hal yang rumit. Dengan memilih platform yang tepat dan mengikuti langkah-langkah di atas, Anda dapat meningkatkan layanan pelanggan tanpa mengeluarkan biaya besar. Mulailah dari tujuan yang jelas, pilih platform gratis seperti HubSpot atau Chatera, lalu pasang di situs bisnis Anda—jika belum memiliki situs, simak juga panduan [membuat website otomatis dengan bantuan AI](/blog/cara-membuat-website-otomatis-dengan-bantuan-ai) serta [cara menggunakan AI untuk otomatisasi kerja](/blog/cara-menggunakan-ai-untuk-otomatisasi-kerja) agar alur operasional tim makin efisien. Segera coba dan rasakan manfaatnya bagi bisnis Anda!

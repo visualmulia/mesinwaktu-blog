@@ -1,0 +1,608 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const posts = await getCollection('blog');
+
+const categories = [
+	{
+		id: 'produktivitas-bisnis',
+		title: 'Produktivitas Kerja, Otomatisasi & Bisnis',
+		icon: '⚡',
+		description: 'Panduan otomatisasi alur kerja harian, analisis data bisnis kecil, manajemen proyek tim, dan ringkasan dokumen panjang.',
+		slugs: [
+			'cara-menggunakan-ai-untuk-otomatisasi-kerja',
+			'pengaruh-ai-dalam-efisiensi-manajemen-proyek',
+			'manfaat-ai-dalam-analisis-data-bisnis-kecil',
+			'rekomendasi-tools-ai-gratis-untuk-produktivitas',
+			'tools-ai-terbaik-untuk-meringkas-dokumen-panjang',
+		]
+	},
+	{
+		id: 'konten-marketing',
+		title: 'Marketing, SEO & Kreasi Konten AI',
+		icon: '🎨',
+		description: 'Strategi riset kata kunci SEO, otomatisasi media sosial dan email marketing, presentasi, gambar AI, hingga edit video tanpa watermark.',
+		slugs: [
+			'penerapan-ai-untuk-riset-kata-kunci-seo',
+			'cara-membuat-konten-sosial-media-otomatis-dengan-ai',
+			'cara-otomatisasi-email-marketing-menggunakan-ai',
+			'cara-menggunakan-ai-untuk-membuat-presentasi-menarik',
+			'rekomendasi-tools-ai-generator-gambar-gratis',
+			'aplikasi-ai-untuk-edit-video-otomatis-tanpa-watermark',
+		]
+	},
+	{
+		id: 'coding-web',
+		title: 'Coding, Website & Chatbot AI',
+		icon: '💻',
+		description: 'Panduan belajar Python bersama AI, penggunaan DeepSeek untuk developer, pembuatan website otomatis, dan chatbot layanan pelanggan gratis.',
+		slugs: [
+			'panduan-lengkap-menggunakan-deepseek-untuk-coding',
+			'cara-belajar-pemrograman-python-cepat-dengan-ai',
+			'cara-membuat-website-otomatis-dengan-bantuan-ai',
+			'cara-membuat-chatbot-customer-service-gratis',
+		]
+	},
+	{
+		id: 'belajar-tools',
+		title: 'Pembelajaran & Extension Produktivitas',
+		icon: '🧠',
+		description: 'Pemanfaatan AI sebagai tutor bahasa asing dan daftar ekstensi browser AI terbaik untuk efisiensi riset harian.',
+		slugs: [
+			'cara-menggunakan-ai-untuk-belajar-bahasa-asing',
+			'rekomendasi-extension-browser-berbasis-ai-terbaik',
+		]
+	}
+];
+
+const assignedSlugs = new Set(categories.flatMap((c) => c.slugs));
+const uncategorizedPosts = posts.filter((p) => !assignedSlugs.has(p.slug));
+
+const getPostBySlug = (slug: string) => posts.find((p) => p.slug === slug);
+
+const formatDate = (dateStr: string | Date) => {
+	const options: Intl.DateTimeFormatOptions = { year: 'numeric', month: 'short', day: 'numeric' };
+	return new Date(dateStr).toLocaleDateString('id-ID', options);
+};
+---
+
+<Layout 
+	title="Sitemap & Daftar Isi Lengkap - MesinWaktu" 
+	description="Peta situs dan daftar isi kategori panduan MesinWaktu. Temukan seluruh artikel AI produktivitas, coding, SEO, otomatisasi kerja, dan tools gratis dengan mudah.">
+	
+	<!-- Hero Section -->
+	<section class="sitemap-hero">
+		<div class="container hero-inner">
+			<span class="badge">DIREKTORI &amp; DAFTAR ISI</span>
+			<h1>Sitemap &amp; Indeks Kategori</h1>
+			<p class="lead">
+				Jelajahi seluruh koleksi panduan kecerdasan buatan (AI), tutorial otomatisasi kerja, tips coding, dan strategi produktivitas digital yang tersusun rapi berdasarkan topik.
+			</p>
+			<div class="hero-stats">
+				<div class="stat-item">
+					<span class="stat-number">{posts.length}</span>
+					<span class="stat-label">Artikel Panduan</span>
+				</div>
+				<div class="stat-item">
+					<span class="stat-number">{categories.length}</span>
+					<span class="stat-label">Klaster Kategori</span>
+				</div>
+				<div class="stat-item">
+					<span class="stat-number">100%</span>
+					<span class="stat-label">Akses Gratis</span>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Main Categories Section -->
+	<section class="sitemap-content">
+		<div class="container content-container">
+
+			<!-- Category Quick Jump Navigation -->
+			<div class="quick-nav">
+				<span class="quick-nav-title">Lompat ke Topik:</span>
+				<div class="quick-nav-links">
+					{categories.map((cat) => (
+						<a href={`#${cat.id}`} class="quick-nav-pill">
+							<span class="pill-icon">{cat.icon}</span>
+							<span>{cat.title}</span>
+						</a>
+					))}
+					<a href="#halaman-utama" class="quick-nav-pill">
+						<span class="pill-icon">📄</span>
+						<span>Halaman Utama</span>
+					</a>
+				</div>
+			</div>
+
+			<!-- Categories Group -->
+			<div class="categories-list">
+				{categories.map((cat) => {
+					const categoryPosts = cat.slugs
+						.map((s) => getPostBySlug(s))
+						.filter(Boolean);
+
+					return (
+						<div id={cat.id} class="category-block">
+							<div class="category-header">
+								<div class="category-title-wrap">
+									<span class="category-icon">{cat.icon}</span>
+									<div>
+										<h2 class="category-title">{cat.title}</h2>
+										<p class="category-desc">{cat.description}</p>
+									</div>
+								</div>
+								<span class="category-count">{categoryPosts.length} Panduan</span>
+							</div>
+
+							<div class="articles-grid">
+								{categoryPosts.map((post) => post && (
+									<article class="article-item">
+										<a href={`/blog/${post.slug}`} class="article-link">
+											<div class="article-info">
+												<div class="article-meta">
+													<span class="article-date">{formatDate(post.data.date)}</span>
+													<span class="article-author">&bull; {post.data.author}</span>
+												</div>
+												<h3 class="article-title">{post.data.title}</h3>
+												<p class="article-snippet">
+													{post.data.description || (post.body ? post.body.slice(0, 110) + '...' : '')}
+												</p>
+											</div>
+											<div class="article-arrow">
+												<span>Baca Panduan</span>
+												<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+											</div>
+										</a>
+									</article>
+								))}
+							</div>
+						</div>
+					);
+				})}
+
+				{uncategorizedPosts.length > 0 && (
+					<div id="panduan-terbaru" class="category-block">
+						<div class="category-header">
+							<div class="category-title-wrap">
+								<span class="category-icon">🚀</span>
+								<div>
+									<h2 class="category-title">Panduan AI Terbaru Lainnya</h2>
+									<p class="category-desc">Artikel panduan dan ulasan teknologi AI terkini yang baru saja diterbitkan.</p>
+								</div>
+							</div>
+							<span class="category-count">{uncategorizedPosts.length} Panduan</span>
+						</div>
+
+						<div class="articles-grid">
+							{uncategorizedPosts.map((post) => (
+								<article class="article-item">
+									<a href={`/blog/${post.slug}`} class="article-link">
+										<div class="article-info">
+											<div class="article-meta">
+												<span class="article-date">{formatDate(post.data.date)}</span>
+												<span class="article-author">&bull; {post.data.author}</span>
+											</div>
+											<h3 class="article-title">{post.data.title}</h3>
+											<p class="article-snippet">
+												{post.data.description || (post.body ? post.body.slice(0, 110) + '...' : '')}
+											</p>
+										</div>
+										<div class="article-arrow">
+											<span>Baca Panduan</span>
+											<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+										</div>
+									</a>
+								</article>
+							))}
+						</div>
+					</div>
+				)}
+			</div>
+
+			<!-- Static Pages Directory -->
+			<div id="halaman-utama" class="static-pages-block">
+				<div class="category-header">
+					<div class="category-title-wrap">
+						<span class="category-icon">📄</span>
+						<div>
+							<h2 class="category-title">Halaman Informasi &amp; Legalitas Situs</h2>
+							<p class="category-desc">Struktur navigasi utama, profil redaksi, dan kebijakan transparansi MesinWaktu.</p>
+						</div>
+					</div>
+				</div>
+
+				<div class="pages-grid">
+					<a href="/" class="page-card">
+						<div class="page-title">Beranda (Home)</div>
+						<div class="page-path">mesinwaktu.web.id/</div>
+						<p class="page-desc">Halaman depan berisi kumpulan artikel AI terbaru, otomatisasi, dan teknologi pilihan.</p>
+					</a>
+					<a href="/search" class="page-card">
+						<div class="page-title">Pencarian Artikel</div>
+						<div class="page-path">mesinwaktu.web.id/search</div>
+						<p class="page-desc">Fitur pencarian cepat untuk menemukan panduan tools AI atau topik pemrograman spesifik.</p>
+					</a>
+					<a href="/about" class="page-card">
+						<div class="page-title">Tentang Kami (About)</div>
+						<div class="page-path">mesinwaktu.web.id/about</div>
+						<p class="page-desc">Visi, misi, standar editorial, dan profil tim kurator teknologi MesinWaktu.</p>
+					</a>
+					<a href="/privacy" class="page-card">
+						<div class="page-title">Kebijakan Privasi (Privacy Policy)</div>
+						<div class="page-path">mesinwaktu.web.id/privacy</div>
+						<p class="page-desc">Informasi pengelolaan data pengunjung dan kebijakan cookie layanan iklan digital.</p>
+					</a>
+					<a href="/terms" class="page-card">
+						<div class="page-title">Syarat &amp; Ketentuan (Terms)</div>
+						<div class="page-path">mesinwaktu.web.id/terms</div>
+						<p class="page-desc">Ketentuan pemanfaatan konten panduan, kode contoh, dan hak cipta editorial.</p>
+					</a>
+					<a href="/disclaimer" class="page-card">
+						<div class="page-title">Disclaimer Teknologi</div>
+						<div class="page-path">mesinwaktu.web.id/disclaimer</div>
+						<p class="page-desc">Pernyataan independensi ulasan tools AI dan batasan tanggung jawab penggunaan.</p>
+					</a>
+					<a href="/contact" class="page-card">
+						<div class="page-title">Hubungi Kami (Contact)</div>
+						<div class="page-path">mesinwaktu.web.id/contact</div>
+						<p class="page-desc">Saluran komunikasi pembaca, saran topik artikel, dan koreksi editorial.</p>
+					</a>
+				</div>
+			</div>
+
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.sitemap-hero {
+		background: linear-gradient(180deg, #EFF6FF 0%, rgba(240, 244, 248, 0.45) 100%);
+		padding: 4rem 1rem 3.5rem 1rem;
+		text-align: center;
+		border-bottom: 1px solid var(--border-color);
+	}
+
+	.hero-inner {
+		max-width: 800px;
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 1.25rem;
+	}
+
+	.badge {
+		display: inline-block;
+		font-size: 0.8rem;
+		font-weight: 700;
+		letter-spacing: 1.5px;
+		color: var(--accent);
+		background-color: var(--card-bg);
+		padding: 0.35rem 0.85rem;
+		border-radius: 99px;
+		border: 1px solid rgba(37, 99, 235, 0.22);
+	}
+
+	h1 {
+		font-size: 2.8rem;
+		letter-spacing: -1px;
+		color: var(--text-primary);
+		line-height: 1.2;
+	}
+
+	.lead {
+		font-size: 1.15rem;
+		color: var(--text-secondary);
+		line-height: 1.7;
+	}
+
+	.hero-stats {
+		display: flex;
+		gap: 2rem;
+		margin-top: 1rem;
+		padding-top: 1.5rem;
+		border-top: 1px dashed var(--border-color);
+		justify-content: center;
+		flex-wrap: wrap;
+	}
+
+	.stat-item {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+
+	.stat-number {
+		font-size: 1.8rem;
+		font-weight: 800;
+		color: var(--accent);
+		font-family: var(--font-display);
+	}
+
+	.stat-label {
+		font-size: 0.85rem;
+		color: var(--text-secondary);
+		font-weight: 500;
+	}
+
+	.sitemap-content {
+		padding: 3rem 1rem 5rem 1rem;
+	}
+
+	.content-container {
+		max-width: 900px;
+		margin: 0 auto;
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.quick-nav {
+		background-color: var(--card-bg);
+		padding: 1.25rem 1.5rem;
+		border-radius: 12px;
+		border: 1px solid var(--border-color);
+		box-shadow: var(--shadow-sm);
+		display: flex;
+		flex-direction: column;
+		gap: 0.75rem;
+	}
+
+	.quick-nav-title {
+		font-size: 0.85rem;
+		font-weight: 700;
+		color: var(--text-secondary);
+		text-transform: uppercase;
+		letter-spacing: 0.5px;
+	}
+
+	.quick-nav-links {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+	}
+
+	.quick-nav-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 0.4rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--text-primary);
+		background-color: var(--bg-color);
+		padding: 0.4rem 0.85rem;
+		border-radius: 8px;
+		border: 1px solid var(--border-color);
+		text-decoration: none;
+		transition: var(--transition);
+	}
+
+	.quick-nav-pill:hover {
+		background-color: var(--accent-light);
+		color: var(--accent);
+		border-color: var(--accent);
+		transform: translateY(-1px);
+	}
+
+	.categories-list {
+		display: flex;
+		flex-direction: column;
+		gap: 3rem;
+	}
+
+	.category-block {
+		background-color: var(--card-bg);
+		border: 1px solid var(--border-color);
+		border-radius: 16px;
+		padding: 2rem;
+		box-shadow: var(--shadow-sm);
+		scroll-margin-top: 5rem;
+	}
+
+	.category-header {
+		display: flex;
+		justify-content: space-between;
+		align-items: flex-start;
+		gap: 1rem;
+		margin-bottom: 1.5rem;
+		padding-bottom: 1.25rem;
+		border-bottom: 1px solid var(--border-color);
+		flex-wrap: wrap;
+	}
+
+	.category-title-wrap {
+		display: flex;
+		gap: 1rem;
+		align-items: flex-start;
+	}
+
+	.category-icon {
+		font-size: 2rem;
+		line-height: 1;
+		background-color: var(--accent-light);
+		padding: 0.5rem;
+		border-radius: 10px;
+	}
+
+	.category-title {
+		font-size: 1.45rem;
+		font-weight: 700;
+		color: var(--text-primary);
+		margin-bottom: 0.25rem;
+	}
+
+	.category-desc {
+		font-size: 0.95rem;
+		color: var(--text-secondary);
+		line-height: 1.5;
+	}
+
+	.category-count {
+		font-size: 0.8rem;
+		font-weight: 700;
+		color: var(--accent);
+		background-color: var(--accent-light);
+		padding: 0.35rem 0.75rem;
+		border-radius: 20px;
+		white-space: nowrap;
+	}
+
+	.articles-grid {
+		display: flex;
+		flex-direction: column;
+		gap: 1rem;
+	}
+
+	.article-item {
+		border: 1px solid var(--border-color);
+		border-radius: 12px;
+		transition: var(--transition);
+		background-color: #F8FAFC;
+	}
+
+	.article-item:hover {
+		border-color: var(--accent);
+		background-color: #FFFFFF;
+		box-shadow: var(--shadow-md);
+		transform: translateX(4px);
+	}
+
+	.article-link {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 1.25rem 1.5rem;
+		gap: 1.5rem;
+		text-decoration: none;
+		color: inherit;
+	}
+
+	.article-info {
+		flex: 1;
+	}
+
+	.article-meta {
+		font-size: 0.8rem;
+		color: var(--text-secondary);
+		margin-bottom: 0.35rem;
+	}
+
+	.article-title {
+		font-size: 1.15rem;
+		font-weight: 700;
+		color: var(--text-primary);
+		line-height: 1.35;
+		margin-bottom: 0.4rem;
+		transition: color 0.2s;
+	}
+
+	.article-item:hover .article-title {
+		color: var(--accent);
+	}
+
+	.article-snippet {
+		font-size: 0.9rem;
+		color: var(--text-secondary);
+		line-height: 1.5;
+	}
+
+	.article-arrow {
+		display: flex;
+		align-items: center;
+		gap: 0.4rem;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: var(--accent);
+		white-space: nowrap;
+		flex-shrink: 0;
+	}
+
+	.article-item:hover .article-arrow {
+		color: var(--accent-hover);
+	}
+
+	.static-pages-block {
+		background-color: var(--card-bg);
+		border: 1px solid var(--border-color);
+		border-radius: 16px;
+		padding: 2rem;
+		box-shadow: var(--shadow-sm);
+		scroll-margin-top: 5rem;
+	}
+
+	.pages-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+		gap: 1rem;
+	}
+
+	.page-card {
+		padding: 1.25rem;
+		border: 1px solid var(--border-color);
+		border-radius: 10px;
+		background-color: #F8FAFC;
+		text-decoration: none;
+		color: inherit;
+		transition: var(--transition);
+		display: flex;
+		flex-direction: column;
+		gap: 0.35rem;
+	}
+
+	.page-card:hover {
+		border-color: var(--accent);
+		background-color: #FFFFFF;
+		box-shadow: var(--shadow-sm);
+		transform: translateY(-2px);
+	}
+
+	.page-title {
+		font-size: 1rem;
+		font-weight: 700;
+		color: var(--text-primary);
+	}
+
+	.page-card:hover .page-title {
+		color: var(--accent);
+	}
+
+	.page-path {
+		font-size: 0.75rem;
+		font-family: monospace;
+		color: var(--accent);
+		margin-bottom: 0.25rem;
+	}
+
+	.page-desc {
+		font-size: 0.85rem;
+		color: var(--text-secondary);
+		line-height: 1.4;
+	}
+
+	@media (max-width: 640px) {
+		h1 {
+			font-size: 2.2rem;
+		}
+
+		.hero-stats {
+			gap: 1.25rem;
+		}
+
+		.article-link {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 0.75rem;
+		}
+
+		.article-arrow {
+			align-self: flex-start;
+		}
+
+		.category-header {
+			flex-direction: column;
+		}
+	}
+</style>

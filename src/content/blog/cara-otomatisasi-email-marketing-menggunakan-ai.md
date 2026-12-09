@@ -82,7 +82,7 @@ Meskipun AI menawarkan banyak manfaat, ada beberapa hal yang perlu diperhatikan:
 
 ## Kesimpulan
 
-Otomatisasi email marketing menggunakan AI adalah strategi yang efektif untuk meningkatkan personalisasi, efisiensi, dan konversi. Dengan mengikuti langkah-langkah di atas, Anda dapat memulai tanpa harus memiliki tim besar. Mulailah dari alur kerja sederhana, pilih platform yang tepat, dan manfaatkan fitur AI untuk hasil maksimal.
+Otomatisasi email marketing menggunakan AI adalah strategi yang efektif untuk meningkatkan personalisasi, efisiensi, dan konversi. Dengan mengikuti langkah-langkah di atas, Anda dapat memulai tanpa harus memiliki tim besar. Mulailah dari alur kerja sederhana, kombinasikan kampanye email Anda dengan strategi [membuat konten sosial media otomatis dengan AI](/blog/cara-membuat-konten-sosial-media-otomatis-dengan-ai), lalu optimalkan segmentasi audiens melalui panduan [manfaat AI dalam analisis data bisnis kecil](/blog/manfaat-ai-dalam-analisis-data-bisnis-kecil).
 
 ## FAQ
 

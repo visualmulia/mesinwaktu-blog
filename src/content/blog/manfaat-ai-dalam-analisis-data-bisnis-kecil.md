@@ -66,4 +66,4 @@ Di era digital, data adalah aset berharga. Namun, bagi bisnis kecil, mengolah da
 
 ## Kesimpulan
 
-Manfaat AI dalam analisis data bisnis kecil sangat besar, mulai dari prediksi tren hingga efisiensi operasional. Meskipun ada tantangan, solusi yang tepat dan pendekatan bertahap dapat membantu UMKM memanfaatkan AI untuk bertahan dan berkembang di era digital. Dengan AI, bisnis kecil tidak hanya bertahan tetapi juga bersaing di level yang lebih tinggi.
+Manfaat AI dalam analisis data bisnis kecil sangat besar, mulai dari prediksi tren hingga efisiensi operasional. Hasil analisis perilaku pelanggan tersebut dapat langsung Anda hubungkan ke alur [otomatisasi email marketing menggunakan AI](/blog/cara-otomatisasi-email-marketing-menggunakan-ai) maupun alur [cara menggunakan AI untuk otomatisasi kerja](/blog/cara-menggunakan-ai-untuk-otomatisasi-kerja) di operasional harian tim. Meskipun ada tantangan, solusi yang tepat dan pendekatan bertahap dapat membantu UMKM memanfaatkan AI untuk bertahan dan berkembang di era digital. Dengan AI, bisnis kecil tidak hanya bertahan tetapi juga bersaing di level yang lebih tinggi.

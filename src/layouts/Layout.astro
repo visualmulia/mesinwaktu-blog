@@ -5,15 +5,21 @@ interface Props {
 	title: string;
 	description?: string;
 	image?: string;
+	type?: 'website' | 'article';
 }
 
-const { title, description = "Eksplorasi kecerdasan buatan, tren teknologi masa depan, dan panduan praktis pemanfaatan AI untuk melipatgandakan produktivitas.", image } = Astro.props;
+const {
+	title,
+	description = "Eksplorasi kecerdasan buatan, tren teknologi masa depan, dan panduan praktis pemanfaatan AI untuk melipatgandakan produktivitas.",
+	image,
+	type = 'website'
+} = Astro.props;
 
 // Determine absolute canonical URL and image URL for metadata
 const canonicalURL = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin).href;
-const ogImage = image 
-	? (image.startsWith('http') ? image : new URL(image, Astro.url.origin).href)
-	: new URL('/favicon.svg', Astro.url.origin).href;
+const ogImage = image
+	? (image.startsWith('http') ? image : new URL(image, Astro.site ?? Astro.url.origin).href)
+	: new URL('/favicon.svg', Astro.site ?? Astro.url.origin).href;
 ---
 
 <!doctype html>
@@ -30,18 +36,19 @@ const ogImage = image
 		<link rel="canonical" href={canonicalURL} />
 		
 		<!-- Open Graph / Facebook -->
-		<meta property="og:type" content="website" />
+		<meta property="og:type" content={type} />
+		<meta property="og:site_name" content="MesinWaktu" />
 		<meta property="og:url" content={canonicalURL} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:image" content={ogImage} />
 
 		<!-- Twitter -->
-		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content={canonicalURL} />
-		<meta property="twitter:title" content={title} />
-		<meta property="twitter:description" content={description} />
-		<meta property="twitter:image" content={ogImage} />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content={canonicalURL} />
+		<meta name="twitter:title" content={title} />
+		<meta name="twitter:description" content={description} />
+		<meta name="twitter:image" content={ogImage} />
 	</head>
 	<body>
 		<!-- Header Navbar -->
@@ -52,6 +59,7 @@ const ogImage = image
 				</a>
 				<nav class="nav">
 					<a href="/" class="nav-link">Home</a>
+					<a href="/sitemap" class="nav-link">Daftar Isi</a>
 					<a href="/about" class="nav-link">Tentang</a>
 					<a href="/search" class="nav-link search-nav-btn" title="Cari Artikel">
 						<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
@@ -77,6 +85,7 @@ const ogImage = image
 				<div class="footer-bottom">
 					<p>&copy; {new Date().getFullYear()} MesinWaktu. All rights reserved.</p>
 					<div class="footer-links">
+						<a href="/sitemap" class="footer-link">Sitemap &amp; Kategori</a>
 						<a href="/about" class="footer-link">Tentang Kami</a>
 						<a href="/privacy" class="footer-link">Privacy Policy</a>
 						<a href="/terms" class="footer-link">Terms of Service</a>
@@ -91,7 +100,7 @@ const ogImage = image
 
 <style>
 	.header {
-		background-color: rgba(246, 244, 240, 0.85);
+		background-color: rgba(240, 244, 248, 0.88);
 		backdrop-filter: blur(10px);
 		border-bottom: 1px solid var(--border-color);
 		position: sticky;
