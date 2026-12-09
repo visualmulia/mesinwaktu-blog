@@ -1,15 +1,18 @@
 ---
-title: "6 Tools Claude Underrated (Skills & MCP) untuk Menghemat Jam Kerja di 2026"
-date: "2026-12-09"
-author: "Tim Redaksi MesinWaktu"
-featured_image: ""
+title: 6 Tools Claude Underrated (Skills & MCP) untuk Menghemat Jam Kerja di 2026
+date: 2026-12-09
+author: Tim Redaksi MesinWaktu
+featured_image: /images/uploads/six-claude-tools-in-a-toolbox-1-.png
+description: Ulasan jujur 6 tools ekosistem Claude berbasis Skills dan Model
+  Context Protocol (MCP) yang jarang dibahas—mulai dari Skill Seekers, Proof
+  Engine, hingga Clypmint B-Roll, lengkap dengan cek fakta prasyarat dan status
+  repo.
 tags:
-  - "Claude AI"
-  - "MCP Server"
-  - "Agent Skills"
-  - "Otomatisasi Kerja"
-  - "Produktivitas AI"
-description: "Ulasan jujur 6 tools ekosistem Claude berbasis Skills dan Model Context Protocol (MCP) yang jarang dibahas—mulai dari Skill Seekers, Proof Engine, hingga Clypmint B-Roll, lengkap dengan cek fakta prasyarat dan status repo."
+  - Claude AI
+  - MCP Server
+  - Agent Skills
+  - Otomatisasi Kerja
+  - Produktivitas AI
 ---
 
 ## Jawaban Singkat: Apa Saja Tools Ekosistem Claude yang Menghemat Jam Kerja?
