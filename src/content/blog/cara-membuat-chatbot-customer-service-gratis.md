@@ -1,12 +1,14 @@
 ---
-title: "Cara Membuat Chatbot Customer Service Gratis: Panduan Lengkap 2025"
-date: "2026-11-30"
-author: "Admin"
+title: "Cara Membuat Chatbot Customer Service Gratis: Panduan Lengkap 2026"
+date: 2026-11-30
+author: Admin
 featured_image: ""
+description: Pelajari cara membuat chatbot customer service gratis dengan
+  panduan langkah demi langkah. Bandingkan platform terbaik dan terapkan tanpa
+  coding untuk tingkatkan layanan pelanggan.
 tags:
-  - "Chatbot"
-  - "Customer Service"
-description: "Pelajari cara membuat chatbot customer service gratis dengan panduan langkah demi langkah. Bandingkan platform terbaik dan terapkan tanpa coding untuk tingkatkan layanan pelanggan."
+  - Chatbot
+  - Customer Service
 ---
 
 ## Pendahuluan
