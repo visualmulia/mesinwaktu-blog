@@ -1,15 +1,18 @@
 ---
-title: "Riset 148 Ribu Prompt AI: Rahasia Orang Jago Prompt Ternyata Bukan Nulis Detail, Tapi Ini"
-date: "2026-12-10T16:04:00+08:00"
-author: "Tim Redaksi MesinWaktu"
-featured_image: ""
-category: "belajar-tools"
+title: "Riset 148 Ribu Prompt AI: Rahasia Orang Jago Prompt Ternyata Bukan Nulis
+  Detail, Tapi Ini"
+date: 2026-12-10T16:04:00+08:00
+author: Tim Redaksi MesinWaktu
+featured_image: /images/uploads/iterative-ai-prompting-concepts-1-1-.png
+category: belajar-tools
+description: "Analisis 148.876 prompt AI mengungkap pola mengejutkan: orang
+  menemukan keinginan sebenarnya setelah mencoba, bukan sebelum menulis prompt.
+  Ini cara pakainya."
 tags:
-  - "Prompt AI"
-  - "Teknik Prompting"
-  - "Produktivitas AI"
-  - "Belajar AI"
-description: "Analisis 148.876 prompt AI mengungkap pola mengejutkan: orang menemukan keinginan sebenarnya setelah mencoba, bukan sebelum menulis prompt. Ini cara pakainya."
+  - Prompt AI
+  - Teknik Prompting
+  - Produktivitas AI
+  - Belajar AI
 ---
 
 Pernah nggak kamu menghabiskan 20 menit menulis prompt panjang berisi segalanya—peran, gaya bahasa, format, bahkan larangan—lalu hasilnya tetap terasa hambar? Kamu bukan sendirian. Seorang peneliti di balik situs Feedough baru saja membedah 148.876 prompt AI yang diketik pengguna sungguhan, dan menemukan satu pola yang bikin geleng-geleng kepala: kebanyakan dari kita sebenarnya belum tahu apa yang kita mau sampai AI menunjukkan hasilnya.
