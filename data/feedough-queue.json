@@ -48,9 +48,10 @@
       "sourcePubDate": "Tue, 24 Nov 2026 11:15:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "cara-membuat-tools-kustom-untuk-bisnis-dengan-claude",
+      "publishedAt": "2026-12-10T13:34:38.341Z",
+      "publishedTitle": "Cara Membuat Tools Kustom untuk Bisnis dengan Claude: Panduan Pemula"
     },
     {
       "url": "https://feedough.co/p/your-claude-skills-could-be-stealing-your-data",
@@ -1423,14 +1424,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-10T13:21:35.678Z",
+  "lastSyncedAt": "2026-12-10T13:34:28.107Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 142,
-    "published": 4,
-    "pendingTotal": 138,
-    "pendingBacklog": 138,
+    "published": 5,
+    "pendingTotal": 137,
+    "pendingBacklog": 137,
     "pendingNewMonitor": 0
   }
 }
