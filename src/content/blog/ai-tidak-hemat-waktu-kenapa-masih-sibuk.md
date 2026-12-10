@@ -1,15 +1,16 @@
 ---
-title: "AI Katanya Menghemat Waktu, Tapi Kenapa Kita Makin Sibuk?"
-date: "2026-12-10T21:21:44+08:00"
-author: "Tim Redaksi MesinWaktu"
-featured_image: ""
-category: "produktivitas-bisnis"
+title: AI Katanya Menghemat Waktu, Tapi Kenapa Kita Makin Sibuk?
+date: 2026-12-10T21:21:44+08:00
+author: Tim Redaksi MesinWaktu
+featured_image: /images/uploads/ai-drafts-and-the-hidden-workload-2-1-.png
+category: produktivitas-bisnis
+description: AI menjanjikan waktu luang, tapi kenyataannya kita makin sibuk.
+  Kenali 'AI fatigue' dan cara bijak mengukur waktu yang benar-benar hemat.
 tags:
-  - "AI fatigue"
-  - "Produktivitas"
-  - "Manajemen Waktu"
-  - "Efisiensi Kerja"
-description: "AI menjanjikan waktu luang, tapi kenyataannya kita makin sibuk. Kenali 'AI fatigue' dan cara bijak mengukur waktu yang benar-benar hemat."
+  - AI fatigue
+  - Produktivitas
+  - Manajemen Waktu
+  - Efisiensi Kerja
 ---
 
 Pernah nggak sih kamu merasa sudah pakai AI untuk segala hal—nulis email, bikin ringkasan, sampai bikin kode—tapi kok akhir-akhir ini malah tambah sibuk? Rasanya seperti ada yang salah. Dulu kita berharap AI bisa memangkas jam kerja, tapi kenyataannya kita justru terjebak dalam lingkaran tanpa ujung: mencoba tool baru, memperbaiki hasil, dan mengejar standar yang makin tinggi. Ternyata, fenomena ini bukan cuma kamu yang rasakan. Banyak orang di seluruh dunia mengalaminya, dan para peneliti mulai memberi nama: **AI fatigue** atau kelelahan AI.
