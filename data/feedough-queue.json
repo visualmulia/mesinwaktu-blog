@@ -37,9 +37,10 @@
       "sourcePubDate": "Thu, 26 Nov 2026 12:00:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-tidak-hemat-waktu-kenapa-masih-sibuk",
+      "publishedAt": "2026-12-10T13:21:44.450Z",
+      "publishedTitle": "AI Katanya Menghemat Waktu, Tapi Kenapa Kita Makin Sibuk?"
     },
     {
       "url": "https://feedough.co/p/how-i-make-money-with-claude",
@@ -1422,14 +1423,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-10T08:03:46.571Z",
+  "lastSyncedAt": "2026-12-10T13:21:35.678Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 142,
-    "published": 3,
-    "pendingTotal": 139,
-    "pendingBacklog": 139,
+    "published": 4,
+    "pendingTotal": 138,
+    "pendingBacklog": 138,
     "pendingNewMonitor": 0
   }
 }
