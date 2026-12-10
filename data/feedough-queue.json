@@ -26,9 +26,10 @@
       "sourcePubDate": "Tue, 01 Dec 2026 14:00:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "seni-prompt-ai-iteratif-jangan-minta-hasil-jadi",
+      "publishedAt": "2026-12-10T08:04:00.130Z",
+      "publishedTitle": "Riset 148 Ribu Prompt AI: Rahasia Orang Jago Prompt Ternyata Bukan Nulis Detail, Tapi Ini"
     },
     {
       "url": "https://feedough.co/p/they-say-ai-saves-you-hours-then-why-am-i-still-so-busy",
@@ -1421,14 +1422,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-09T15:48:29.303Z",
+  "lastSyncedAt": "2026-12-10T08:03:46.571Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 142,
-    "published": 2,
-    "pendingTotal": 140,
-    "pendingBacklog": 140,
+    "published": 3,
+    "pendingTotal": 139,
+    "pendingBacklog": 139,
     "pendingNewMonitor": 0
   }
 }
