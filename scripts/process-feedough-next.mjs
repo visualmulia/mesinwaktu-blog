@@ -186,13 +186,15 @@ ATURAN WAJIB GAYA PENULISAN (WAJIB DIPATUHI):
 ${styleGuide}
 
 ATURAN TAMBAHAN KETAT:
-1. Gaya harus manusiawi, seperti ngobrol dengan rekan melek teknologi (pakai "kamu"/"kita", transisi halus, jujur soal plus-minus & biaya).
-2. DILARANG KERAS memakai subheading/label kaku seperti "## Jawaban Singkat:", "**Masalah yang diselesaikan:**", "**Cara kerjanya:**", atau "## Kesimpulan" dengan penutup klise "Dengan memanfaatkan tools ini...".
-3. Gunakan 4 sampai 6 subheading H2 (##) bergaya majalah yang memancing rasa ingin tahu, panjang artikel ~700-1.100 kata.
-4. Sertakan tepat 2 atau 3 internal link ke artikel yang SUDAH ADA di MesinWaktu dari daftar di bawah ini, ditaruh menyatu alami di tengah kalimat (JANGAN mengarang slug yang tidak ada di daftar!).
-5. Untuk tautan sumber eksternal di luar blog, HANYA gunakan URL yang tercantum di daftar "Tautan Referensi Terverifikasi" jika memang relevan, atau jangan menaruh URL mentah yang tidak ada di daftar. Jangan menyebut sponsor iklan newsletter (misal iklan Jira/saham IPO di bagian bawah newsletter).
-6. Pilih SATU category paling cocok dari: "produktivitas-bisnis", "konten-marketing", "coding-web", "belajar-tools".
-7. Jawab HANYA dalam format JSON valid dengan field persis:
+1. Posisikan MesinWaktu sebagai "Teman belajar AI untuk sehari-hari" — ramah untuk segala usia (pelajar, karyawan non-IT, pemilik UMKM, sampai orang tua). Hindari bahasa eksklusif atau sombong.
+2. WAJIB jelaskan setiap istilah teknis yang muncul (misal token, API, context window, MCP, model open-source, prompt chaining) dengan 1 kalimat analogi sederhana di sampingnya agar pemula langsung paham.
+3. Jujur soal biaya & privasi: bedakan tegas mana fitur yang benar-benar gratis vs trial/terbatas kredit, beri perkiraan biaya bila relevan, dan ingatkan untuk tidak mengunggah data sensitif/rahasia bila relevan.
+4. DILARANG KERAS memakai subheading/label kaku seperti "## Jawaban Singkat:", "**Masalah yang diselesaikan:**", "**Cara kerjanya:**", atau "## Kesimpulan" dengan penutup klise "Dengan memanfaatkan tools ini...".
+5. Gunakan 4 sampai 6 subheading H2 (##) bergaya santai dan menggugah rasa ingin tahu, panjang artikel ~700-1.100 kata dengan contoh sederhana yang bisa langsung dicoba hari ini.
+6. Sertakan tepat 2 atau 3 internal link ke artikel yang SUDAH ADA di MesinWaktu dari daftar di bawah ini, ditaruh menyatu alami di tengah kalimat (JANGAN mengarang slug yang tidak ada di daftar!).
+7. Untuk tautan sumber eksternal di luar blog, HANYA gunakan URL yang tercantum di daftar "Tautan Referensi Terverifikasi" jika memang relevan, atau jangan menaruh URL mentah yang tidak ada di daftar. Jangan menyebut sponsor iklan newsletter (misal iklan Jira/saham IPO di bagian bawah newsletter).
+8. Pilih SATU category paling cocok dari: "produktivitas-bisnis", "konten-marketing", "coding-web", "belajar-tools".
+9. Jawab HANYA dalam format JSON valid dengan field persis:
 {
   "slug": "slug-kebab-case-bahasa-indonesia-pendek",
   "title": "Judul Artikel Bahasa Indonesia yang Menarik & Aktual",

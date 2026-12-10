@@ -14,6 +14,9 @@ export async function getStaticPaths() {
 const { post, allPosts = [] } = Astro.props;
 const { Content, headings } = await post.render();
 
+const wordCount = (post.body || '').trim().split(/\s+/).filter(Boolean).length;
+const readMinutes = Math.max(2, Math.ceil(wordCount / 200));
+
 const tocHeadings = headings.filter((h) => h.depth === 2 || h.depth === 3);
 
 // Related posts: prioritize shared tags, then latest publish date (max 3)
@@ -74,7 +77,9 @@ const formatDate = (dateStr: string | Date) => {
 				<a href="/" class="back-link">← Kembali ke Home</a>
 				<div class="post-meta">
 					<span>{formatDate(post.data.date)}</span>
-					<span>•</span>
+					<span>&bull;</span>
+					<span>{readMinutes} mnt baca</span>
+					<span>&bull;</span>
 					<span>Ditulis oleh {post.data.author}</span>
 				</div>
 				<h1 class="post-title">{post.data.title}</h1>
@@ -122,9 +127,12 @@ const formatDate = (dateStr: string | Date) => {
 					<span class="author-badge">Dewan Redaksi</span>
 					<h3 class="author-name">Tim Redaksi MesinWaktu</h3>
 					<p class="author-desc">
-						Praktisi teknologi dan analis pemanfaatan kecerdasan buatan (AI). Menyajikan panduan aplikatif seputar otomatisasi kerja, pemrograman, riset SEO, dan tools AI produktivitas untuk kreator serta pelaku bisnis digital.
+						Teman belajar AI untuk sehari-hari. Menyajikan panduan sederhana, kamus istilah mudah dipahami segala usia, dan ulasan jujur soal biaya maupun batas gratis berbagai tools AI terkini.
 					</p>
-					<a href="/about" class="author-link">Pelajari Visi &amp; Standar Editorial Kami &rarr;</a>
+					<div class="author-links-row">
+						<a href="/mulai" class="author-link">Baru Kenal AI? Mulai dari Nol &rarr;</a>
+						<a href="/about" class="author-link-muted">Standar Editorial &rarr;</a>
+					</div>
 				</div>
 			</div>
 			
@@ -541,13 +549,32 @@ const formatDate = (dateStr: string | Date) => {
 		margin: 0.3rem 0;
 	}
 
+	.author-links-row {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 1.25rem;
+		margin-top: 0.35rem;
+	}
+
 	.author-link {
 		font-size: 0.9rem;
 		font-weight: 600;
 		color: var(--accent);
 		display: inline-flex;
 		align-items: center;
-		margin-top: 0.25rem;
+	}
+
+	.author-link-muted {
+		font-size: 0.9rem;
+		font-weight: 600;
+		color: var(--text-secondary);
+		display: inline-flex;
+		align-items: center;
+	}
+
+	.author-link-muted:hover {
+		color: var(--text-primary);
+		text-decoration: underline;
 	}
 
 	.author-link:hover {

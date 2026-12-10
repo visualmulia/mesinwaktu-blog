@@ -1,9 +1,11 @@
 # MesinWaktu
-Eksplorasi kecerdasan buatan, tren teknologi masa depan, dan panduan praktis pemanfaatan AI untuk melipatgandakan produktivitas Anda.
+Teman belajar AI untuk sehari-hari. Panduan sederhana, kamus istilah membumi untuk segala usia, dan ulasan jujur tools AI dari contoh praktis yang bisa langsung dicoba.
 
 ## Core Pages
-- [Beranda](https://www.mesinwaktu.web.id/) - Halaman utama eksplorasi AI.
-- [Tentang Kami](https://www.mesinwaktu.web.id/#about) - Informasi tentang redaksi MesinWaktu.
+- [Beranda](https://www.mesinwaktu.web.id/) - Panduan AI terbaru berdasarkan kebutuhan pembaca.
+- [Mulai dari Nol](https://www.mesinwaktu.web.id/mulai) - Panduan pemula ramah segala usia: contoh aman, kamus bahasa manusia, & aturan privasi.
+- [Daftar Isi & Sitemap](https://www.mesinwaktu.web.id/sitemap) - Direktori seluruh panduan berdasarkan topik.
+- [Tentang Kami](https://www.mesinwaktu.web.id/about) - Standar editorial dan redaksi MesinWaktu.
 - [Kontak](https://www.mesinwaktu.web.id/contact) - Hubungi kami.
 - [Disclaimer](https://www.mesinwaktu.web.id/disclaimer) - Sangkalan hukum.
 - [Privacy Policy](https://www.mesinwaktu.web.id/privacy) - Kebijakan privasi.
