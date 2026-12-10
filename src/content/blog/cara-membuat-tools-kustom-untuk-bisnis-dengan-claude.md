@@ -1,15 +1,17 @@
 ---
 title: "Cara Membuat Tools Kustom untuk Bisnis dengan Claude: Panduan Pemula"
-date: "2026-12-10T21:34:38+08:00"
-author: "Tim Redaksi MesinWaktu"
-featured_image: ""
-category: "produktivitas-bisnis"
+date: 2026-12-10T21:34:38+08:00
+author: Tim Redaksi MesinWaktu
+featured_image: /images/uploads/small-shop-inventory-built-with-claude-2.png
+category: produktivitas-bisnis
+description: Pelajari cara memanfaatkan Claude untuk membangun tools kustom bagi
+  bisnis Anda. Panduan langkah demi langkah untuk pemula, dari menemukan masalah
+  hingga menjual solusi.
 tags:
-  - "Claude"
-  - "AI untuk Bisnis"
-  - "Tools Kustom"
-  - "Pemula"
-description: "Pelajari cara memanfaatkan Claude untuk membangun tools kustom bagi bisnis Anda. Panduan langkah demi langkah untuk pemula, dari menemukan masalah hingga menjual solusi."
+  - Claude
+  - AI untuk Bisnis
+  - Tools Kustom
+  - Pemula
 ---
 
 Pernahkah kamu merasa kewalahan dengan tugas repetitif di bisnis atau pekerjaanmu? Misalnya, mencatat pesanan manual, merekap data penjualan, atau menjawab pertanyaan pelanggan yang itu-itu saja. Banyak dari kita mengalami hal ini, dan seringkali solusinya terasa mahal: menyewa developer untuk membuat aplikasi khusus. Tapi, bagaimana jika ada cara yang lebih mudah dan terjangkau? Di sinilah Claude, salah satu AI canggih, bisa menjadi penyelamat.
