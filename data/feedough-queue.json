@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "url": "https://feedough.co/p/how-ai-destroyed-my-career",
+      "sourceTitle": "How AI Destroyed My Career",
+      "sourcePubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
+      "discoveredAt": "2026-12-10T16:26:53.338Z",
+      "isPostBootstrapNew": true,
+      "status": "pending",
+      "publishedSlug": null,
+      "publishedAt": null
+    },
+    {
       "url": "https://feedough.co/p/underrated-claude-tools-how-i-use-them-to-save-hours",
       "sourceTitle": "Underrated Claude Tools & How I Use Them To Save Hours",
       "sourcePubDate": "Tue, 08 Dec 2026 16:50:00 +0000",
@@ -1424,14 +1434,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-10T13:34:28.107Z",
+  "lastSyncedAt": "2026-12-10T16:26:53.338Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
-    "total": 142,
+    "total": 143,
     "published": 5,
-    "pendingTotal": 137,
+    "pendingTotal": 138,
     "pendingBacklog": 137,
-    "pendingNewMonitor": 0
+    "pendingNewMonitor": 1
   }
 }
