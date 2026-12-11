@@ -6,9 +6,10 @@
       "sourcePubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
       "discoveredAt": "2026-12-10T16:26:53.338Z",
       "isPostBootstrapNew": true,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-mengancam-karier-pertanyaan-reflektif",
+      "publishedAt": "2026-12-11T16:09:13.191Z",
+      "publishedTitle": "Ketika AI Mengancam Karier: 3 Pertanyaan Reflektif Sebelum Terlambat"
     },
     {
       "url": "https://feedough.co/p/underrated-claude-tools-how-i-use-them-to-save-hours",
@@ -1434,14 +1435,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-10T16:26:53.338Z",
+  "lastSyncedAt": "2026-12-11T16:09:01.024Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 143,
-    "published": 5,
-    "pendingTotal": 138,
+    "published": 6,
+    "pendingTotal": 137,
     "pendingBacklog": 137,
-    "pendingNewMonitor": 1
+    "pendingNewMonitor": 0
   }
 }
