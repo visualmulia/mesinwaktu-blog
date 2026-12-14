@@ -70,9 +70,10 @@
       "sourcePubDate": "Tue, 17 Nov 2026 13:00:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "hati-hati-instal-claude-skills-bisa-bocorkan-data",
+      "publishedAt": "2026-12-14T15:21:24.750Z",
+      "publishedTitle": "Hati-Hati Instal Claude Skills: 1 dari 4 Berisiko Bocorkan Data Pribadimu"
     },
     {
       "url": "https://feedough.co/p/people-prefer-dating-ai-over-humans-now",
@@ -1435,14 +1436,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-13T15:37:04.190Z",
+  "lastSyncedAt": "2026-12-14T15:21:13.604Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 143,
-    "published": 6,
-    "pendingTotal": 137,
-    "pendingBacklog": 137,
+    "published": 7,
+    "pendingTotal": 136,
+    "pendingBacklog": 136,
     "pendingNewMonitor": 0
   }
 }
