@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "url": "https://feedough.co/p/ai-is-making-me-sexist",
+      "sourceTitle": "AI is Making Me Sexist",
+      "sourcePubDate": "Tue, 15 Dec 2026 13:10:00 +0000",
+      "discoveredAt": "2026-12-15T21:16:39.228Z",
+      "isPostBootstrapNew": true,
+      "status": "pending",
+      "publishedSlug": null,
+      "publishedAt": null
+    },
+    {
       "url": "https://feedough.co/p/how-ai-destroyed-my-career",
       "sourceTitle": "How AI Destroyed My Career",
       "sourcePubDate": "Thu, 10 Dec 2026 16:00:00 +0000",
@@ -1436,14 +1446,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-14T16:55:24.975Z",
+  "lastSyncedAt": "2026-12-15T21:16:39.228Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
-    "total": 143,
+    "total": 144,
     "published": 7,
-    "pendingTotal": 136,
+    "pendingTotal": 137,
     "pendingBacklog": 136,
-    "pendingNewMonitor": 0
+    "pendingNewMonitor": 1
   }
 }
