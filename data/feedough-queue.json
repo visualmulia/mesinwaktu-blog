@@ -6,9 +6,10 @@
       "sourcePubDate": "Tue, 15 Dec 2026 13:10:00 +0000",
       "discoveredAt": "2026-12-15T21:16:39.228Z",
       "isPostBootstrapNew": true,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-bias-gender-stereotip-jangan-percaya-begitu-saja",
+      "publishedAt": "2026-12-16T12:07:50.292Z",
+      "publishedTitle": "AI Diam-Diam Bikin Kita Makin Bias? Ini Buktinya dan Cara Menyikapinya"
     },
     {
       "url": "https://feedough.co/p/how-ai-destroyed-my-career",
@@ -1446,14 +1447,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-15T21:16:39.228Z",
+  "lastSyncedAt": "2026-12-16T12:07:39.923Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 144,
-    "published": 7,
-    "pendingTotal": 137,
+    "published": 8,
+    "pendingTotal": 136,
     "pendingBacklog": 136,
-    "pendingNewMonitor": 1
+    "pendingNewMonitor": 0
   }
 }
