@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "url": "https://feedough.co/p/why-i-m-scared-of-openai-s-new-releases",
+      "sourceTitle": "Why I’m Scared of OpenAI's New Releases",
+      "sourcePubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
+      "discoveredAt": "2026-12-18T06:19:12.457Z",
+      "isPostBootstrapNew": true,
+      "status": "published",
+      "publishedSlug": "ai-bisa-tebak-pin-dari-gerakan-jari-apa-artinya-buat-privasi-kita",
+      "publishedAt": "2026-12-18T06:19:29.515Z",
+      "publishedTitle": "AI Bisa Tebak PIN dari Gerakan Jari? Ini Artinya buat Privasi Kita Sehari-hari"
+    },
+    {
       "url": "https://feedough.co/p/ai-is-making-me-sexist",
       "sourceTitle": "AI is Making Me Sexist",
       "sourcePubDate": "Tue, 15 Dec 2026 13:10:00 +0000",
@@ -1447,12 +1458,12 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-17T08:06:08.952Z",
+  "lastSyncedAt": "2026-12-18T06:19:12.457Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
-    "total": 144,
-    "published": 8,
+    "total": 145,
+    "published": 9,
     "pendingTotal": 136,
     "pendingBacklog": 136,
     "pendingNewMonitor": 0
