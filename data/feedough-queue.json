@@ -103,9 +103,10 @@
       "sourcePubDate": "Thu, 12 Nov 2026 14:45:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-pura-pura-peduli-eliza-effect-dan-bahaya-scam",
+      "publishedAt": "2026-12-21T06:58:11.375Z",
+      "publishedTitle": "AI Pura-Pura Peduli? Fenomena ELIZA Effect dan Bahayanya buat Kita Sehari-hari"
     },
     {
       "url": "https://feedough.co/p/claude-did-this-in-30-minutes-that-humans-couldn-t-in-25-years",
@@ -1458,14 +1459,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-20T07:39:19.111Z",
+  "lastSyncedAt": "2026-12-21T06:58:01.152Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 145,
-    "published": 9,
-    "pendingTotal": 136,
-    "pendingBacklog": 136,
+    "published": 10,
+    "pendingTotal": 135,
+    "pendingBacklog": 135,
     "pendingNewMonitor": 0
   }
 }
