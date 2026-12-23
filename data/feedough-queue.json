@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "url": "https://feedough.co/p/your-ai-wrapped-2026-is-here",
+      "sourceTitle": "Your AI Wrapped 2026 Is Here",
+      "sourcePubDate": "Tue, 22 Dec 2026 16:45:00 +0000",
+      "discoveredAt": "2026-12-23T06:56:12.543Z",
+      "isPostBootstrapNew": true,
+      "status": "published",
+      "publishedSlug": "ai-2026-agent-ilmiah-dan-model-lokal",
+      "publishedAt": "2026-12-23T06:56:33.183Z",
+      "publishedTitle": "AI di 2026: Agen yang Ambil Alih Komputer, Temuan Ilmiah, dan Model Lokal yang Bikin Hemat"
+    },
+    {
       "url": "https://feedough.co/p/why-i-m-scared-of-openai-s-new-releases",
       "sourceTitle": "Why I’m Scared of OpenAI's New Releases",
       "sourcePubDate": "Thu, 17 Dec 2026 13:00:00 +0000",
@@ -1459,12 +1470,12 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-22T08:31:37.801Z",
+  "lastSyncedAt": "2026-12-23T06:56:12.543Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
-    "total": 145,
-    "published": 10,
+    "total": 146,
+    "published": 11,
     "pendingTotal": 135,
     "pendingBacklog": 135,
     "pendingNewMonitor": 0
