@@ -125,9 +125,10 @@
       "sourcePubDate": "Thu, 05 Nov 2026 16:10:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "claude-temukan-misteri-nsa-25-tahun-tapi-hati-hati-terlalu-percaya",
+      "publishedAt": "2026-12-25T07:28:42.621Z",
+      "publishedTitle": "Claude Pecahkan Misteri 25 Tahun dalam 30 Menit, Tapi Ada Peringatan soal Terlalu Percaya AI"
     },
     {
       "url": "https://feedough.co/p/china-s-biggest-ai-loss-its-reason",
@@ -1470,14 +1471,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-24T08:21:40.604Z",
+  "lastSyncedAt": "2026-12-25T07:28:28.569Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 146,
-    "published": 11,
-    "pendingTotal": 135,
-    "pendingBacklog": 135,
+    "published": 12,
+    "pendingTotal": 134,
+    "pendingBacklog": 134,
     "pendingNewMonitor": 0
   }
 }
