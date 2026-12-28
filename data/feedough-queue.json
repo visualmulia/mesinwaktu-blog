@@ -136,9 +136,10 @@
       "sourcePubDate": "Sun, 01 Nov 2026 13:30:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-murah-china-dan-pelajaran-bubble-untuk-kita",
+      "publishedAt": "2026-12-28T07:48:30.130Z",
+      "publishedTitle": "Saham AI China Anjlok, Harga API Makin Murah: Apa Artinya buat Pengguna Sehari-hari?"
     },
     {
       "url": "https://feedough.co/p/ai-just-broke-a-30-year-old-rule",
@@ -1471,14 +1472,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-27T08:17:33.308Z",
+  "lastSyncedAt": "2026-12-28T07:48:12.592Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 146,
-    "published": 12,
-    "pendingTotal": 134,
-    "pendingBacklog": 134,
+    "published": 13,
+    "pendingTotal": 133,
+    "pendingBacklog": 133,
     "pendingNewMonitor": 0
   }
 }
