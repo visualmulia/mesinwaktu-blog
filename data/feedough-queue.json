@@ -147,9 +147,10 @@
       "sourcePubDate": "Tue, 27 Oct 2026 12:30:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "ai-bongkar-aturan-30-tahun-eth-dan-peluang-baru",
+      "publishedAt": "2026-12-30T07:41:12.338Z",
+      "publishedTitle": "AI Bongkar Aturan 30 Tahun di Ilmu Komputer: Apa Artinya buat Kita?"
     },
     {
       "url": "https://feedough.co/p/6-ai-skills-worth-learning-for-2027",
@@ -1472,14 +1473,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-29T09:09:51.985Z",
+  "lastSyncedAt": "2026-12-30T07:40:52.396Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 146,
-    "published": 13,
-    "pendingTotal": 133,
-    "pendingBacklog": 133,
+    "published": 14,
+    "pendingTotal": 132,
+    "pendingBacklog": 132,
     "pendingNewMonitor": 0
   }
 }
