@@ -158,9 +158,10 @@
       "sourcePubDate": "Fri, 23 Oct 2026 10:30:00 +0000",
       "discoveredAt": "2026-12-09T15:45:56.424Z",
       "isPostBootstrapNew": false,
-      "status": "pending",
-      "publishedSlug": null,
-      "publishedAt": null
+      "status": "published",
+      "publishedSlug": "enam-keterampilan-ai-yang-layak-dipelajari-2027",
+      "publishedAt": "2027-01-01T07:55:14.701Z",
+      "publishedTitle": "6 Keterampilan AI yang Layak Dipelajari di 2027 (Bukan Sekadar Prompt Engineer)"
     },
     {
       "url": "https://feedough.co/p/claude-involved-in-a-m-rder-case",
@@ -1473,14 +1474,14 @@
       "publishedAt": null
     }
   ],
-  "lastSyncedAt": "2026-12-31T08:59:17.239Z",
+  "lastSyncedAt": "2027-01-01T07:55:03.591Z",
   "rssUrl": "https://rss.beehiiv.com/feeds/nKwDIl5kTE.xml",
   "sitemapUrl": "https://feedough.co/sitemap.xml",
   "stats": {
     "total": 146,
-    "published": 14,
-    "pendingTotal": 132,
-    "pendingBacklog": 132,
+    "published": 15,
+    "pendingTotal": 131,
+    "pendingBacklog": 131,
     "pendingNewMonitor": 0
   }
 }
